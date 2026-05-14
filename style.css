@@ -1,0 +1,148 @@
+@font-face {
+    font-family: hunter;
+    src: url(./Roboto_Condensed-Light.ttf );
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: hunter;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color:#000000 ;
+}
+nav{
+    display:flex ;
+    padding:3px; 
+    margin-left:5px; 
+    justify-content: space-between;
+}
+nav img{
+    height: 10px;
+    width:10px; 
+    margin-left: 4px;
+}
+.logoInfo{
+    display: flex;
+    align-items: center;
+}
+#logoName{
+    color: #F2F2F2;
+    font-size: 7px;
+    font-weight: 700;
+}
+#info{
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+    gap:9px; 
+    color:#F2F2F2; 
+    font-size: 4px;
+}
+#info p{
+     padding:3px 5px; 
+       font-weight: 600;
+       border-radius: 6px;
+}
+#info p:hover{
+     background-color: #FE4D0B;
+}
+
+
+#btn{
+    background-color: #131313;
+    color:#F2F2F2; 
+    font-weight: 600;
+    font-size: 4px;
+    padding:3px 4px; 
+    border-radius: 2px;
+}
+#btn:hover{
+    background-color: #FE4D0B;
+}
+#text{
+    font-size: 23px;
+    margin-left:24px; 
+    font-weight: 600;
+    color:#FDFDFD;  
+}
+
+#center{
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+    gap:3px; 
+  
+}
+#center  p {
+    background-color: #131313;
+    color:#F2F2F2; 
+     font-weight: 600;
+    font-size: 4px;
+    padding:3px 5px; 
+    border-radius: 6px;
+
+}
+#center p:hover{
+    background-color: #FE4D0B;
+}
+
+
+/* card */
+.card{
+    display: flex;
+    margin:13px 23px; 
+    gap:15px ;
+}
+.container{
+    height:125px; 
+    width:100px; 
+    font-size: 8px;
+    color:white;
+    background-color: #131313;
+    gap:3px; 
+    border-radius:8px; 
+}
+.container img{
+    height:75px; 
+    width: 100px;
+    object-fit:cover ; 
+    border-radius:8px; 
+
+}
+#cardInfo{
+     margin-left:4px; 
+
+
+}
+
+#cardInfo p:nth-child(1){
+   color: #ED9568;
+   border-radius: 2px;
+   font-size: 3px;
+   font-weight: 100;
+   background-color: #591F09;
+   display: inline-block;
+   padding:2px 5px; 
+  
+}
+
+#cardInfo p:nth-child(2){
+   font-size: 8px;
+   font-weight:6300;
+   margin-top: 4px;
+  
+}
+
+#cardInfo p:nth-child(3){
+   color: gray;
+   margin-top:4px; 
+   font-size:3.5px; 
+   font-weight: 500;
+   color:#686A69; 
+}
